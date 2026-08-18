@@ -1,0 +1,24 @@
+body{
+    background-color: darkslategrey;
+}
+h1{
+    background-color: beige;
+    color: darkslategrey;
+}
+p.top{
+    background-color: red;
+}
+p.mid{
+    background-color: yellow;
+}
+p.bot{
+    background-color: green;
+}
+p{
+    background-color: cornflowerblue;
+    color: darkslateblue;
+}
+img{
+    width: 200px;
+    height: 140px;
+}
